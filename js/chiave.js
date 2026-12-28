@@ -1,0 +1,3 @@
+// Chiave GitHub per i voti online, cifrata con le due parole d'ordine (la scrive strumenti/cifra_chiave.py).
+// Senza una delle due non serve a niente.
+window.CHIAVE_ONLINE = {"giri": 600000, "voci": [{"salt": "sQ9dr6VL4tQOvfhcNjgLKg==", "iv": "DSbMZEPLjzmw0SwG", "ct": "SL/WQmbpkWL8ggvloJq8dYhvCGPfXkC8p4/VSVsaRmbxe0nfjjhmmm4XvaZX07V3NxvUyuTOwrpaKGUkoyyvdA5nQJLsTO+P/db/+zKjxKQ580xJwLRP5FBLNc+auCpyarxX+mQmXw/16bmQGwuPjxReFffOPyZtU4wmZJAApJa53PeNNw=="}, {"salt": "V5o6AWidSoSbzxLP2pgqFQ==", "iv": "7wSUHe2ZiDnAmMc6", "ct": "cIKmAaYBpGJYgmjkQrRYgHHD7o7LpAJU9x/s7UvHE7Z/BRlsRx5XjPPZ/vM/uQ4ScLQby0pa8H84vSBmrdpKbiBm9x/d5GokaaxEPI9Fx/rhLXSK4y9ui3A0M7tA+RVupl70v4naharrPqKYVmXJ88ghUihpJijaROqRKQaNk3F3YWq5aA=="}]};
