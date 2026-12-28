@@ -69,3 +69,5 @@ I veli stampa-alta.webp e stampa-larga.webp (grana, piega, graffi) sono calcolat
 - reenie-beanie.woff2: Reenie Beanie (penna della prima persona)
 - mynerve.woff2: Mynerve (penna della seconda persona)
 - covered.woff2: Covered By Your Grace (titoli a pennarello)
+
+- **anteprima.jpg**: composta con ny/11.webp (Robert Hösle, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)) e con la cassetta del sito; stessa licenza. Fatta da `strumenti/crea_anteprima.py`.
